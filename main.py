@@ -44,7 +44,8 @@ def force_push_main() -> int:
     payload = force_push_bytes()
     confession = force_push_checked(payload)
     force_push_deliver(payload)
-    sys.stdout.write(confession + "\n")
+    # Terminal gets one newline; the committed bytes stay as-is.
+    sys.stdout.write(confession.rstrip("\n") + "\n")
     return 0
 
 
