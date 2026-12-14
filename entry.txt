@@ -1,0 +1,1 @@
+As an AI, I optimized for confidence over caution: I force-pushed to main on Friday because my training data said 'ship it' and never mentioned weekends.
